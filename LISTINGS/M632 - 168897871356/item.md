@@ -12,6 +12,6 @@ _Ward Beck WBS M632_
 
 Ward Beck WBS M632. Ward Beck WBS M632, untested Ward Beck WBS M632, untested
 
-![M632 - Power Supply - 168897871356 - 01.jpg](<M632 - Power Supply - 168897871356 - 01.jpg>)
-![M632 - Power Supply - 168897871356 - 02.jpg](<M632 - Power Supply - 168897871356 - 02.jpg>)
-![M632 - Power Supply - 168897871356 - 03.jpg](<M632 - Power Supply - 168897871356 - 03.jpg>)
+![M632 - Power Supply - 168897871356 - 01.jpg](<168897871356 - 01.jpg>)
+![M632 - Power Supply - 168897871356 - 02.jpg](<168897871356 - 02.jpg>)
+![M632 - Power Supply - 168897871356 - 03.jpg](<168897871356 - 03.jpg>)
