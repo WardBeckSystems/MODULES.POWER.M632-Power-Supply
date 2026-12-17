@@ -17,6 +17,8 @@ Ward-Beck Systems M632, 1983|16. Wiki page: [M632 on WBSps.ca](https://wardbecks
 
 **For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [19xx - M632 - P002 - 1-1.jpg](MANUALS/19xx%20-%20M632%20-%20P002%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
