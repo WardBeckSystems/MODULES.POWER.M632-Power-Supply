@@ -4,7 +4,7 @@
 
 ## M632 - Power Supply - 168897871356
 
-**LIVE** · $75.00 Buy It Now, Click to see shipping cost, eBay Money Back Guarantee · 2026|59-12-01 · New York, New York, US · [details](<M632 - 168897871356/item.md>)
+**ENDED** · $75.00 Buy It Now, Click to see shipping cost, eBay Money Back Guarantee · 2026|59-12-01 · New York, New York, US · [details](<M632 - 168897871356/item.md>)
 
 <a href="M632%20-%20168897871356/168897871356%20-%2001.jpg"><img src="M632%20-%20168897871356/168897871356%20-%2001.jpg" width="200" alt="M632 - Power Supply - 168897871356 - 01.jpg"></a>
 <a href="M632%20-%20168897871356/168897871356%20-%2002.jpg"><img src="M632%20-%20168897871356/168897871356%20-%2002.jpg" width="200" alt="M632 - Power Supply - 168897871356 - 02.jpg"></a>

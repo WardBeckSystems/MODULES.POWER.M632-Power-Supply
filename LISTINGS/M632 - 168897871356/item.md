@@ -1,12 +1,19 @@
 # M632 - Power Supply - 168897871356
 
-**LIVE** · $75.00 Buy It Now, Click to see shipping cost, eBay Money Back Guarantee · 2026|59-12-01 · New York, New York, US
+**ENDED** · $75.00 Buy It Now, Click to see shipping cost, eBay Money Back Guarantee · 2026|59-12-01 · New York, New York, US
 
 _Ward Beck WBS M632_
 
 - Item: 168897871356
 - Seen on: eBay (PicClick)
 - Link: https://www.ebay.com/itm/168897871356
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 75.00 USD | LIVE |
+| 2026|59-12-23 | 75.00 USD | ENDED |
 
 ## Description
 
